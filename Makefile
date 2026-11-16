@@ -1,8 +1,20 @@
 # Build all community BOFs for bof-management.
 # Requires: x86_64-w64-mingw32-gcc, i686-w64-mingw32-gcc (MinGW-w64)
 #
-# Each tool has its own upstream repo with different conventions; the per-tool
-# targets below reproduce the upstream build faithfully.
+# Upstreams:
+#   ClipboardWindow              — https://github.com/BronzeTicket/ClipboardWindow-Inject
+#   injectAmsiBypass             — https://github.com/sliverarmory/injectAmsiBypass
+#   injectEtwBypass              — https://github.com/sliverarmory/injectEtwBypass
+#   patchit                      — https://github.com/sliverarmory/BOF-patchit
+#   etw_patching                 — https://github.com/ajpc500/BOFs  (ETW)
+#   static_syscalls_apc_spawn    — https://github.com/ajpc500/BOFs  (StaticSyscallsAPCSpawn)
+#   static_syscalls_inject       — https://github.com/ajpc500/BOFs  (StaticSyscallsInject)
+#   syscalls_shellcode_injection — https://github.com/ajpc500/BOFs  (SyscallsInject)
+#   spawn                        — https://github.com/boku7/HOLLOW
+#   SpawnProcess                 — https://github.com/NVISOsecurity/CobaltWhispers
+#   unhook                       — https://github.com/rsmudge/unhook-bof
+#
+# Each tool has its own upstream conventions; per-tool targets reproduce them.
 
 CC_x64 := x86_64-w64-mingw32-gcc
 CC_x86 := i686-w64-mingw32-gcc
@@ -100,3 +112,6 @@ unhook:
 clean:
 	find $(OUTBASE) -name '*.o' -delete
 	@echo "Cleaned."
+
+list:
+	@for d in src/*/; do echo $$(basename $$d); done
