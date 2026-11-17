@@ -1,0 +1,10 @@
+NOTICE for src/ClipboardWindow/
+
+The upstream repository does not include a LICENSE file. The vendored
+copy is redistributed here with attribution as part of an Empire
+module pack.
+
+- Upstream: https://github.com/BronzeTicket/ClipboardWindow-Inject
+- Commit: b91dd51e5dffcc545f99599bbe336fdd04abc0b2
+- Path: (repo root)
+- Author: BronzeTicket

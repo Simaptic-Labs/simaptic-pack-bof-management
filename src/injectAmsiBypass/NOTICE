@@ -1,0 +1,10 @@
+NOTICE for src/injectAmsiBypass/
+
+The upstream repository does not include a LICENSE file. The vendored
+copy is redistributed here with attribution as part of an Empire
+module pack.
+
+- Upstream: https://github.com/sliverarmory/injectAmsiBypass
+- Commit: fb6b87bb7e1182c67ed4abb61c04d5198d128d13
+- Path: (repo root)
+- Author: boku7 (packaged by sliverarmory)

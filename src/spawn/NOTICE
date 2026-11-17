@@ -1,0 +1,10 @@
+NOTICE for src/spawn/
+
+The upstream repository does not include a LICENSE file. The vendored
+copy is redistributed here with attribution as part of an Empire
+module pack.
+
+- Upstream: https://github.com/boku7/HOLLOW
+- Commit: af68e53c46422e03512fc98b2417a3a82709a622
+- Path: (repo root)
+- Author: boku7

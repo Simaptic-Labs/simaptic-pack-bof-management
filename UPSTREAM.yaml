@@ -58,8 +58,10 @@ sources:
     repo: https://github.com/boku7/HOLLOW
     commit: af68e53c46422e03512fc98b2417a3a82709a622
     path: ""
-    license: MIT
+    license: none
     author: boku7
+    # Note: boku7/HOLLOW later added an MIT LICENSE.md (post-pin). The pinned
+    # commit predates it, so the vendored copy is treated as no-license-upstream.
     differs: []
 
   static_syscalls_apc_spawn:

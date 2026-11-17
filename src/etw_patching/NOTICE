@@ -1,0 +1,10 @@
+NOTICE for src/etw_patching/
+
+The upstream repository does not include a LICENSE file. The vendored
+copy is redistributed here with attribution as part of an Empire
+module pack.
+
+- Upstream: https://github.com/ajpc500/BOFs
+- Commit: 870118b1fe5224abc4f0d8b96af840a7011c84a0
+- Path: ETW
+- Author: Alfie Champion (ajpc500)

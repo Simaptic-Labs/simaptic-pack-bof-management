@@ -1,0 +1,10 @@
+NOTICE for src/syscalls_shellcode_injection/
+
+The upstream repository does not include a LICENSE file. The vendored
+copy is redistributed here with attribution as part of an Empire
+module pack.
+
+- Upstream: https://github.com/ajpc500/BOFs
+- Commit: a24058fcafb97625f6ffb03e6675ebab8b3418b4
+- Path: SyscallsInject
+- Author: Alfie Champion (ajpc500)
