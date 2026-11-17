@@ -19,7 +19,9 @@ opsec_safe: false
 language: bof
 min_language_version: ''
 comments:
-  - https://github.com/Cylance/UnhookingPOC
+  - https://github.com/rsmudge/unhook-bof
+  - Inspired by Cylance's Universal Unhooking research (original repo
+    github.com/Cylance/UnhookingPOC is no longer available).
 options:
   - name: Architecture
     description: Architecture of the BOF to generate with (x64 or x86).

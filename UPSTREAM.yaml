@@ -1,0 +1,95 @@
+# Upstream provenance for vendored sources under src/.
+# Each entry records the upstream repo, the commit the vendored copy matches,
+# the subdirectory in upstream, and files that differ (empty = exact match).
+# See README.md for the generated "Sources and licenses" table.
+
+sources:
+  ClipboardWindow:
+    repo: https://github.com/BronzeTicket/ClipboardWindow-Inject
+    commit: b91dd51e5dffcc545f99599bbe336fdd04abc0b2
+    path: ""
+    license: none
+    author: BronzeTicket
+    differs: []
+
+  SpawnProcess:
+    repo: https://github.com/NVISOsecurity/CobaltWhispers
+    commit: c9960d630b7ff80a55eb6e0a6bc27556f298292a
+    path: src/Injection/SpawnProcess
+    license: MIT
+    author: NVISO
+    differs:
+      - SpawnProcess.c
+      - syscalls.h
+
+  etw_patching:
+    repo: https://github.com/ajpc500/BOFs
+    commit: 870118b1fe5224abc4f0d8b96af840a7011c84a0
+    path: ETW
+    license: none
+    author: Alfie Champion (ajpc500)
+    differs: []
+
+  injectAmsiBypass:
+    repo: https://github.com/sliverarmory/injectAmsiBypass
+    commit: fb6b87bb7e1182c67ed4abb61c04d5198d128d13
+    path: ""
+    license: none
+    author: boku7 (packaged by sliverarmory)
+    differs: []
+
+  injectEtwBypass:
+    repo: https://github.com/sliverarmory/injectEtwBypass
+    commit: 8c3359c298388e135f9c553ec621491410894967
+    path: ""
+    license: GPL-2.0
+    author: boku7 (packaged by sliverarmory)
+    differs: []
+
+  patchit:
+    repo: https://github.com/sliverarmory/BOF-patchit
+    commit: 397e106f8a329d1999cd35b402c054b3237374a7
+    path: ""
+    license: Apache-2.0
+    author: sliverarmory
+    differs: []
+
+  spawn:
+    repo: https://github.com/boku7/HOLLOW
+    commit: af68e53c46422e03512fc98b2417a3a82709a622
+    path: ""
+    license: MIT
+    author: boku7
+    differs: []
+
+  static_syscalls_apc_spawn:
+    repo: https://github.com/ajpc500/BOFs
+    commit: d02ee21c5db16fb9504fa524f504a849afb552e5
+    path: StaticSyscallsAPCSpawn
+    license: none
+    author: Alfie Champion (ajpc500)
+    differs: []
+
+  static_syscalls_inject:
+    repo: https://github.com/ajpc500/BOFs
+    commit: d02ee21c5db16fb9504fa524f504a849afb552e5
+    path: StaticSyscallsInject
+    license: none
+    author: Alfie Champion (ajpc500)
+    differs: []
+
+  syscalls_shellcode_injection:
+    repo: https://github.com/ajpc500/BOFs
+    commit: a24058fcafb97625f6ffb03e6675ebab8b3418b4
+    path: SyscallsInject
+    license: none
+    author: Alfie Champion (ajpc500)
+    differs: []
+
+  unhook:
+    repo: https://github.com/rsmudge/unhook-bof
+    commit: e33cd26b325bb8f387a7579564799ddbb8db2f51
+    path: src
+    license: BSD-3-Clause
+    author: Raphael Mudge
+    differs: []
