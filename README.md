@@ -1,4 +1,4 @@
-# empire-pack-bof-management
+# simaptic-pack-bof-management
 
 BOF management modules (community)
 
