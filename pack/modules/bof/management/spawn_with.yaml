@@ -1,0 +1,70 @@
+name: spawn_with
+authors:
+  - name: Rasta Mouse
+    handle: '@_RastaMouse'
+    link: https://twitter.com/_RastaMouse
+  - name: Anthony Rose
+    handle: '@Cx01N'
+    link: https://twitter.com/Cx01N_
+description: |
+  Beacon Object File (BOF) that steals a token from a target process,
+  spawns a new process under that token using CreateProcessWithTokenW,
+  and injects shellcode via EarlyBird APC injection. Useful after token
+  theft or impersonation to spawn a beacon under another user's context
+  without knowing their credentials.
+
+  Requires SeImpersonatePrivilege (typically SYSTEM, administrator, or
+  service account context). x64 only.
+software: ''
+tactics: [TA0002, TA0004, TA0005]
+techniques: [T1134.001, T1134.002, T1055.004]
+background: false
+output_extension:
+needs_admin: true
+opsec_safe: true
+language: bof
+min_language_version: ''
+comments:
+  - https://github.com/rasta-mouse/SpawnWith
+options:
+  - name: Listener
+    description: Listener to use.
+    required: true
+    value: ''
+  - name: Language
+    description: Language of the stager to generate.
+    required: true
+    value: powershell
+    strict: true
+    suggested_values:
+      - powershell
+      - csharp
+      - ironpython
+  - name: PID
+    description: >-
+      Process ID to steal the token from. The target process must be
+      accessible to the current beacon's privilege level.
+    required: true
+    value: ''
+  - name: ProcessName
+    description: >-
+      Executable to spawn under the stolen token (e.g. svchost.exe).
+    required: true
+    value: svchost.exe
+  - name: Architecture
+    description: >-
+      Architecture of the BOF (x64 only).
+    required: true
+    value: x64
+    strict: true
+    suggested_values:
+      - x64
+bof:
+  x86: ''
+  x64: bof/spawn_with/spawn_with.x64.o
+  entry_point: ''
+  format_string: izb
+script_path: ''
+script_end: ''
+advanced:
+  custom_generate: true

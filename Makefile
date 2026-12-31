@@ -24,7 +24,7 @@ OUTBASE := pack/module_source/bof
 
 all: clipboard_window injectAmsiBypass injectEtwBypass patchit \
      etw_patching static_syscalls_apc_spawn static_syscalls_inject \
-     syscalls_shellcode_injection spawn SpawnProcess unhook
+     syscalls_shellcode_injection spawn spawn_with SpawnProcess unhook
 	@echo "Done. All management BOFs built."
 
 # --- BronzeTicket/ClipboardWindow-Inject (2 modules share one .o) ---
@@ -108,6 +108,13 @@ unhook:
 		-I src/unhook -Os -c src/unhook/unhook.c
 	$(CC_x86) -o $(OUTBASE)/unhook/unhook.x86.o \
 		-I src/unhook -Os -c src/unhook/unhook.c
+
+# --- rasta-mouse/SpawnWith (token-based spawn + EarlyBird APC injection) ---
+spawn_with:
+	@echo "Building spawn_with"
+	@mkdir -p $(OUTBASE)/spawn_with
+	$(CC_x64) -o $(OUTBASE)/spawn_with/spawn_with.x64.o \
+		-c src/spawn_with/spawn_with.c
 
 clean:
 	find $(OUTBASE) -name '*.o' -delete
